@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>به‌شه‌كان - سوپه‌ر مارکێت</title>
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --glass: rgba(255, 255, 255, 0.08);
+        }
+
+        body {
+            background-image: linear-gradient(rgba(15, 5, 29, 0.9), rgba(15, 5, 29, 0.9)), 
+                              url('https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        .header {
+            margin-top: 30px;
+            text-align: center;
+            animation: fadeIn 0.8s ease;
+        }
+
+        h1 { color: var(--gold); font-size: 2.5rem; margin-bottom: 5px; }
+        .back-btn {
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            border: 1px solid var(--gold);
+            padding: 5px 15px;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+        .back-btn:hover { background: var(--gold); color: #000; }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            width: 95%;
+            max-width: 500px;
+            margin-top: 30px;
+            padding-bottom: 30px;
+            animation: fadeInUp 1s ease;
+            overflow-y: auto; /* للسماح بالتمرير إذا زادت الأقسام */
+        }
+
+        .category-card {
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 20px;
+            padding: 25px 10px;
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: 0.4s;
+        }
+
+        .category-card:hover {
+            transform: scale(1.05);
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.15);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .cat-icon {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            filter: drop-shadow(0 0 8px var(--gold));
+        }
+
+        .cat-name {
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>به‌شه‌كان</h1>
+        <a href="index.html" class="back-btn">گه‌ڕانه‌وه‌ بۆ زمان</a>
+    </div>
+
+    <div class="categories-grid">
+        <a href="#" class="category-card">
+            <span class="cat-icon">🥛</span>
+            <span class="cat-name">شیره‌مه‌نی</span>
+        </a>
+
+        <a href="#" class="category-card">
+            <span class="cat-icon">🧀</span>
+            <span class="cat-name">پەنیر</span>
+        </a>
+
+        <a href="#" class="category-card">
+            <span class="cat-icon">🍟</span>
+            <span class="cat-name">چپس</span>
+        </a>
+
+        <a href="#" class="category-card">
+            <span class="cat-icon">🥜</span>
+            <span class="cat-name">چه‌ره‌زات</span>
+        </a>
+
+        <a href="#" class="category-card">
+            <span class="cat-icon">🧃</span>
+            <span class="cat-name">شه‌ربه‌ت</span>
+        </a>
+
+        <a href="#" class="category-card">
+            <span class="cat-icon">🍬</span>
+            <span class="cat-name">شیرینی</span>
+        </a>
+
+        <a href="#" class="category-card">
+            <span class="cat-icon">🧼</span>
+            <span class="cat-name">پاککەرەوە</span>
+        </a>
+
+        <a href="#" class="category-card">
+            <span class="cat-icon">🥡</span>
+            <span class="cat-name">سه‌فه‌ری</span>
+        </a>
+    </div>
+
+</body>
+</html>

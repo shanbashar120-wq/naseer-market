@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Market - Al-Qosh</title>
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F9E29C;
+            --glass: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            /* ملاحظة لـ شان: قمت بتغيير الرابط لرابط جديد لضمان تحديث الصورة عندك */
+            background-image: linear-gradient(rgba(15, 5, 29, 0.88), rgba(15, 5, 29, 0.88)), 
+                              url('https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+            
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        h1 {
+            color: var(--gold);
+            font-size: 3.5rem;
+            margin: 0;
+            text-shadow: 0 0 30px rgba(212, 175, 55, 0.5);
+            font-weight: 900;
+        }
+
+        .subtitle {
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 40px;
+        }
+
+        .language-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 380px;
+        }
+
+        .lang-card {
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 15px;
+            padding: 20px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: 0.3s ease;
+        }
+
+        .lang-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.1);
+        }
+
+        .main-text { color: #fff; font-size: 1.4rem; font-weight: bold; }
+        .sub-text { color: rgba(255, 255, 255, 0.5); font-size: 0.8rem; }
+        .icon-gold { color: var(--gold); font-size: 2rem; }
+
+        .ltr { direction: ltr; text-align: left; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>اسواق</h1>
+        <p class="subtitle">اختر اللغة للمتابعة | Select Language</p>
+
+        <div class="language-grid">
+            <a href="categories_ar.html" class="lang-card">
+                <div style="display:flex; flex-direction:column; text-align:right;">
+                    <span class="main-text">اللغة العربية</span>
+                    <span class="sub-text">الاستمرار بالعربية</span>
+                </div>
+                <span class="icon-gold">ع</span>
+            </a>
+
+            <a href="categories_ku.html" class="lang-card">
+                <div style="display:flex; flex-direction:column; text-align:right;">
+                    <span class="main-text">زمانی كوردی</span>
+                    <span class="sub-text">به‌رده‌وام بوون به كوردی</span>
+                </div>
+                <span class="icon-gold">☀</span>
+            </a>
+
+            <a href="categories_en.html" class="lang-card ltr">
+                <span class="icon-gold">🌐</span>
+                <div style="display:flex; flex-direction:column;">
+                    <span class="main-text">English</span>
+                    <span class="sub-text">Continue in English</span>
+                </div>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
